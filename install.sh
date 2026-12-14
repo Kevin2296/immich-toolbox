@@ -6,10 +6,10 @@ set -Eeuo pipefail
 # (commit 4af5776) at runtime and patched it with string replacements.
 
 APP_NAME="immichtoolbox"
-TOOLBOX_VERSION="1.5.3"
+TOOLBOX_VERSION="1.5.4"
 # Pinned images are bumped in this repo after checking upstream for breaking
 # changes; floating tags (:cpu, :alpine) are refreshed by every update run.
-FOLDER_IMAGE="salvoxia/immich-folder-album-creator:2.0.3"
+FOLDER_IMAGE="salvoxia/immich-folder-album-creator:2.1.0"
 PET_IMAGE="ghcr.io/tedornitier/immich-pet-tagger:cpu"
 POWER_IMAGE="ghcr.io/immich-power-tools/immich-power-tools:v0.26.0"
 FACE_IMAGE="rbrucker/immich-face-to-album:1.0.17"

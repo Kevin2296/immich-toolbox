@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.4 (2026-12-14)
+- Folder → Album `2.0.3` → `2.1.0` (automatic upstream update, [release notes](https://github.com/Salvoxia/immich-folder-album-creator/releases/tag/2.1.0)).
+
 ## 1.5.3 (2026-11-23)
 - Memory limits (`mem_limit`) for every Toolbox container: dashboard 64 MB, control 128 MB, folderalbums 512 MB, facealbums 512 MB, powertools 512 MB, pettagger 2 GB. They are caps well above normal use, so no container can take the whole NAS. Existing installations get them with a normal Update or the auto-update cron job.
 
