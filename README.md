@@ -60,7 +60,7 @@ At the end of an interactive install/update the installer offers to create a Tru
 | Dashboard | `nginx:alpine` | floating tag: every update run pulls the newest image |
 | Pet Tagger | `ghcr.io/tedornitier/immich-pet-tagger:cpu` | floating tag: every update run pulls the newest image |
 | Dashboard control | `python:3.12-alpine` | floating tag (Python 3.12 patch releases): every update run pulls the newest image |
-| Folder → Album | `salvoxia/immich-folder-album-creator:2.1.0` | pinned: checked weekly (see below), then rolled out by the next update run |
+| Folder → Album | `salvoxia/immich-folder-album-creator:3.0.0` | pinned: checked weekly (see below), then rolled out by the next update run |
 | Power Tools | `ghcr.io/immich-power-tools/immich-power-tools:v0.26.0` | pinned, same as above |
 | Face → Album | `rbrucker/immich-face-to-album:1.0.17` | pinned, same as above |
 
